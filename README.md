@@ -1,3 +1,5 @@
+> ⚠️ Archived project. No longer maintained.
+
 # Welcome to Hotel Pirates ☠️
 
 List of hotels with images, ratings and cost etc., made with plain JavaScript, HTML and CSS.
